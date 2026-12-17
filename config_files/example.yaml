@@ -1,0 +1,6 @@
+# Path directory to the folder containing the original JSON files.
+json_input_dir: /path/to/original_json_dir/
+
+# Path directory to save the output JSON files.
+json_output_dir: /path/to/output/
+
